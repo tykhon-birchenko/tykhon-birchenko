@@ -9,6 +9,10 @@ Looking for a **Junior SOC Analyst / IT Support** role. Long-term goal: **Red Te
 - **Privacy & OPSEC:** browser fingerprinting, VPN leak testing, threat modeling
 - **Python:** Telegram bots and Mini Apps, automation scripts
 
+### 🛠 Projects
+- **[iOS Privacy Hardening Guide](https://github.com/tykhon-birchenko/ios-privacy-hardening-guide)** — 22-step iOS 27 privacy guide built on a threat model, with 3 protection levels, a custom DNS-over-HTTPS profile and a Python scoring script
+- **SOC log analyzer** (in progress) — Python tool that detects brute-force and suspicious logins in Linux auth logs
+
 ### 📚 Now learning
 Networking fundamentals (TCP/IP, subnetting) · Linux · Wireshark · nmap ·
 Cisco NetAcad Junior Cybersecurity Analyst path · OverTheWire Bandit
